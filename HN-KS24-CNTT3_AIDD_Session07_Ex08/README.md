@@ -1,5 +1,3 @@
-# Bài 08 – Ghi thiết bị cần chuẩn bị
-
 **Đạt 2/2 task được giao.** Đã nâng cấp SQLite và API đặt lịch, đọc lịch, đổi giờ. Task 3 về ô chọn thiết bị và dòng “Cần” trên thẻ chỉ có trong kế hoạch. Ba màn hình hiện tại vẫn dùng được.
 
 [Spec đã duyệt](docs/specs/equipment-request.md) · [Plan](docs/plans/equipment-request.md) · [Nhật ký AI](ai-log.md) · [Minh chứng](evidence/)
