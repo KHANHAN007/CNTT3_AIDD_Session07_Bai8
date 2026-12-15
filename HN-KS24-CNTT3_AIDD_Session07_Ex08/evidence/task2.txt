@@ -1,0 +1,10 @@
+POST ["Micro","Máy chiếu"] → 201 | GET ["Máy chiếu","Micro"]
+POST thiếu equipment → 201 | GET []
+POST [] → 201 | GET []
+POST ["Bảng trắng","Micro","Máy chiếu"] → 201 | GET ["Máy chiếu","Micro","Bảng trắng"]
+POST ["Tivi"] → 400 | Danh sách thiết bị chỉ được gồm Máy chiếu, Micro và Bảng trắng | 7 dòng, không đổi
+POST ["Micro","Tivi"] → 400 | Danh sách thiết bị chỉ được gồm Máy chiếu, Micro và Bảng trắng | 7 dòng, không đổi
+POST "Micro" → 400 | Danh sách thiết bị chỉ được gồm Máy chiếu, Micro và Bảng trắng | 7 dòng, không đổi
+POST null → 400 | Danh sách thiết bị chỉ được gồm Máy chiếu, Micro và Bảng trắng | 7 dòng, không đổi
+PATCH /4/reschedule → 200 | #4 đã hủy, #8 lúc 11:00–12:00 giữ ["Máy chiếu","Micro"]
+GET | 3 lịch cũ giữ nguyên. Lịch #4 không còn hiện.

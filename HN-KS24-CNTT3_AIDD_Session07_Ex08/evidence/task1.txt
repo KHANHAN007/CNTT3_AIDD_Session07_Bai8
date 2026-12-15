@@ -1,0 +1,5 @@
+ĐẠT | Dữ liệu bản sao | 3 phòng, 3 lịch, 1 cột equipment, giá trị [] và mọi trường cũ giữ nguyên
+ĐẠT | Tạo mới lần 1 | 3 phòng, 3 lịch, 1 cột equipment, giá trị [] và mọi trường cũ giữ nguyên
+ĐẠT | Tạo mới lần 2 | 3 phòng, 3 lịch, 1 cột equipment, giá trị [] và mọi trường cũ giữ nguyên
+ĐẠT | Có lịch đã hủy lần 1 | 3 phòng, 3 lịch, 1 cột equipment, giá trị [] và mọi trường cũ giữ nguyên
+ĐẠT | Có lịch đã hủy lần 2 | 3 phòng, 3 lịch, 1 cột equipment, giá trị [] và mọi trường cũ giữ nguyên
